@@ -69,3 +69,8 @@ Database credentials are stored in environment variables and should never be com
 Project Status
 
 Core application features implemented.
+## Screenshots
+
+### Dashboard
+
+![ApplyTrack Dashboard](screenshots/dashboard.png)
