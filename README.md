@@ -23,16 +23,27 @@ Technology Stack
 * ODM: Mongoose
 * API requests: Axios
 
+Project Architecture
+
+* React frontend: Displays the dashboard and application management interface.
+* Axios: Sends HTTP requests from the frontend.
+* Express backend: Handles API requests and application operations.
+* Mongoose: Defines the application schema and interacts with MongoDB.
+* MongoDB Atlas: Stores application records persistently.
+
 Project Structure
 
-* client/ – React frontend
-* server/ – Express backend and MongoDB connection
+* applytrack/client/ – React frontend
+* server/ – Express backend and database connection
+* screenshots/ – Application screenshots
+* CODE0_USAGE.md – Code0 development activity documentation
 
 Installation and Setup
 
 1. Clone the repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/lateesh-21/ApplyTrack.git
+cd ApplyTrack
 
 2. Install backend dependencies
 
@@ -43,7 +54,7 @@ npm install
 
 Create a .env file inside the server folder using .env.example as a reference.
 
-Add your own MongoDB connection string.
+Add your MongoDB connection string and required environment variables.
 
 4. Start the backend
 
@@ -53,7 +64,7 @@ npm run dev
 
 Open another terminal:
 
-cd client
+cd applytrack/client
 npm install
 
 6. Start the frontend
@@ -62,15 +73,34 @@ npm run dev
 
 Open http://localhost:5173/ in your browser.
 
+Screenshots
+
+Dashboard
+
+AI Development Experience – Code0
+
+Code0 VS Code Extension was used during development to assist with understanding and reviewing the application.
+
+The development activities, prompts, assistance received, independent verification and outcomes are documented in CODE0_USAGE.md.
+
+Testing and Verification
+
+The following workflows were manually checked during development:
+
+* Adding a job application.
+* Viewing saved applications.
+* Editing and deleting applications.
+* Searching and filtering applications.
+* Checking dashboard statistics.
+* Verifying MongoDB persistence.
+* Checking the responsive layout.
+
+Known Limitations
+
+* The application currently does not include user authentication.
+* The backend routes and schema are currently defined inline in server/server.js.
+* The application is configured for local development and does not currently have a public deployment.
+
 Security
 
-Database credentials are stored in environment variables and should never be committed to GitHub.
-
-Project Status
-
-Core application features implemented.
-## Screenshots
-
-### Dashboard
-
-![ApplyTrack Dashboard](screenshots/dashboard.png)
+Database credentials are stored in environment variables and should never be committed to GitHub. Use .env.example as a template and provide your own credentials.
